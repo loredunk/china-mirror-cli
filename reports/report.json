@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T04:55:43.568380Z",
+    "generated_at": "2026-12-31T04:59:31.061993Z",
     "version": "0.1.0",
     "mirror_data_updated": "2026-05-08"
   },
   "summary": {
     "total_mirrors": 38,
-    "healthy": 33,
-    "unhealthy": 5,
-    "health_rate": 86.84,
+    "healthy": 34,
+    "unhealthy": 4,
+    "health_rate": 89.47,
     "category_stats": {
       "pip": {
         "total": 3,
@@ -19,12 +19,6 @@
       "docker-hub": {
         "total": 3,
         "ok": 3,
-        "non_ok": 0,
-        "failed": 0
-      },
-      "npm": {
-        "total": 2,
-        "ok": 2,
         "non_ok": 0,
         "failed": 0
       },
@@ -52,7 +46,7 @@
         "non_ok": 0,
         "failed": 0
       },
-      "go": {
+      "npm": {
         "total": 2,
         "ok": 2,
         "non_ok": 0,
@@ -64,9 +58,9 @@
         "non_ok": 0,
         "failed": 0
       },
-      "huggingface": {
-        "total": 1,
-        "ok": 1,
+      "go": {
+        "total": 2,
+        "ok": 2,
         "non_ok": 0,
         "failed": 0
       },
@@ -75,6 +69,12 @@
         "ok": 2,
         "non_ok": 1,
         "failed": 1
+      },
+      "huggingface": {
+        "total": 1,
+        "ok": 1,
+        "non_ok": 0,
+        "failed": 0
       },
       "alpine": {
         "total": 2,
@@ -94,12 +94,6 @@
         "non_ok": 1,
         "failed": 1
       },
-      "rust-install": {
-        "total": 2,
-        "ok": 2,
-        "non_ok": 0,
-        "failed": 0
-      },
       "node-install": {
         "total": 2,
         "ok": 2,
@@ -112,11 +106,17 @@
         "non_ok": 0,
         "failed": 0
       },
+      "rust-install": {
+        "total": 2,
+        "ok": 2,
+        "non_ok": 0,
+        "failed": 0
+      },
       "go-install": {
         "total": 2,
-        "ok": 0,
-        "non_ok": 2,
-        "failed": 2
+        "ok": 1,
+        "non_ok": 1,
+        "failed": 1
       },
       "flutter": {
         "total": 1,
@@ -126,15 +126,14 @@
       }
     },
     "status_breakdown": {
-      "ok": 33,
+      "ok": 34,
       "dns_error": 2,
-      "http_404": 2,
+      "http_404": 1,
       "http_5xx": 1
     },
     "critical_categories": [
       "flutter",
-      "github-repo",
-      "go-install"
+      "github-repo"
     ]
   },
   "results": [
@@ -145,12 +144,12 @@
       "url": "https://mirrors.aliyun.com/pypi/simple",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 231.43,
+      "response_time_ms": 619.98,
       "error_message": null,
       "checked_url": "https://mirrors.aliyun.com/pypi/simple/pip/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.395901Z"
+      "timestamp": "2026-12-31T04:58:25.861191Z"
     },
     {
       "id": "docker-hub-daocloud",
@@ -159,40 +158,12 @@
       "url": "https://docker.m.daocloud.io",
       "status": "ok",
       "http_status": 401,
-      "response_time_ms": 646.78,
+      "response_time_ms": 922.63,
       "error_message": null,
       "checked_url": "https://docker.m.daocloud.io/v2/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.627971Z"
-    },
-    {
-      "id": "npm-npmmirror",
-      "name": "npmmirror (Taobao)",
-      "category": "npm",
-      "url": "https://registry.npmmirror.com",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 1113.19,
-      "error_message": null,
-      "checked_url": "https://registry.npmmirror.com/npm",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.396326Z"
-    },
-    {
-      "id": "docker-ce-tuna",
-      "name": "Tsinghua TUNA Docker CE Mirror",
-      "category": "docker-ce",
-      "url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 1307.58,
-      "error_message": null,
-      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu/",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.403884Z"
+      "timestamp": "2026-12-31T04:58:26.481998Z"
     },
     {
       "id": "docker-hub-1ms",
@@ -201,12 +172,26 @@
       "url": "https://docker.1ms.run",
       "status": "ok",
       "http_status": 401,
-      "response_time_ms": 1582.35,
+      "response_time_ms": 1606.43,
       "error_message": null,
       "checked_url": "https://docker.1ms.run/v2/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.405809Z"
+      "timestamp": "2026-12-31T04:58:25.869912Z"
+    },
+    {
+      "id": "docker-ce-tuna",
+      "name": "Tsinghua TUNA Docker CE Mirror",
+      "category": "docker-ce",
+      "url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 1930.56,
+      "error_message": null,
+      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:25.866440Z"
     },
     {
       "id": "ubuntu-tuna",
@@ -215,12 +200,12 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1598.68,
+      "response_time_ms": 1945.52,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/dists/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.400484Z"
+      "timestamp": "2026-12-31T04:58:25.863081Z"
     },
     {
       "id": "pip-tuna",
@@ -229,40 +214,12 @@
       "url": "https://pypi.tuna.tsinghua.edu.cn/simple",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1702.53,
+      "response_time_ms": 2222.45,
       "error_message": null,
       "checked_url": "https://pypi.tuna.tsinghua.edu.cn/simple/pip/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.395200Z"
-    },
-    {
-      "id": "npm-tencent",
-      "name": "Tencent Cloud NPM Mirror",
-      "category": "npm",
-      "url": "https://mirrors.cloud.tencent.com/npm/",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 1936.98,
-      "error_message": null,
-      "checked_url": "https://mirrors.cloud.tencent.com/npm/npm",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.398144Z"
-    },
-    {
-      "id": "docker-hub-hlmirror",
-      "name": "HLMirror Docker Hub Mirror",
-      "category": "docker-hub",
-      "url": "https://docker.hlmirror.com",
-      "status": "ok",
-      "http_status": 401,
-      "response_time_ms": 1171.02,
-      "error_message": null,
-      "checked_url": "https://docker.hlmirror.com/v2/",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:38.275582Z"
+      "timestamp": "2026-12-31T04:58:25.860638Z"
     },
     {
       "id": "brew-tuna",
@@ -271,12 +228,26 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 872.15,
+      "response_time_ms": 803.48,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/brew.git/HEAD",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:38.988924Z"
+      "timestamp": "2026-12-31T04:58:27.809297Z"
+    },
+    {
+      "id": "docker-hub-hlmirror",
+      "name": "HLMirror Docker Hub Mirror",
+      "category": "docker-hub",
+      "url": "https://docker.hlmirror.com",
+      "status": "ok",
+      "http_status": 401,
+      "response_time_ms": 1220.16,
+      "error_message": null,
+      "checked_url": "https://docker.hlmirror.com/v2/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:27.405396Z"
     },
     {
       "id": "cargo-tuna",
@@ -285,40 +256,26 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1169.95,
+      "response_time_ms": 1063.75,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:38.712223Z"
+      "timestamp": "2026-12-31T04:58:27.797759Z"
     },
     {
-      "id": "docker-ce-ustc",
-      "name": "USTC Docker CE Mirror",
-      "category": "docker-ce",
-      "url": "https://mirrors.ustc.edu.cn/docker-ce/linux/",
+      "id": "npm-npmmirror",
+      "name": "npmmirror (Taobao)",
+      "category": "npm",
+      "url": "https://registry.npmmirror.com",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 2492.57,
+      "response_time_ms": 3320.57,
       "error_message": null,
-      "checked_url": "https://mirrors.ustc.edu.cn/docker-ce/linux/ubuntu/",
+      "checked_url": "https://registry.npmmirror.com/npm",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.404899Z"
-    },
-    {
-      "id": "go-proxy-cn",
-      "name": "China Go Module Proxy",
-      "category": "go",
-      "url": "https://goproxy.cn",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 485.94,
-      "error_message": null,
-      "checked_url": "https://goproxy.cn/github.com/pkg/errors/@v/v0.9.1.info",
-      "verify_type": "go_proxy",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.447995Z"
+      "timestamp": "2026-12-31T04:58:25.861514Z"
     },
     {
       "id": "conda-tuna",
@@ -327,26 +284,12 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 873.23,
+      "response_time_ms": 824.64,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.098532Z"
-    },
-    {
-      "id": "go-proxy-aliyun",
-      "name": "Alibaba Cloud Go Module Proxy",
-      "category": "go",
-      "url": "https://mirrors.aliyun.com/goproxy/",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 167.1,
-      "error_message": null,
-      "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
-      "verify_type": "go_proxy",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.861826Z"
+      "timestamp": "2026-12-31T04:58:28.613529Z"
     },
     {
       "id": "brew-ustc",
@@ -355,54 +298,40 @@
       "url": "https://mirrors.ustc.edu.cn/brew.git",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1397.59,
+      "response_time_ms": 1381.52,
       "error_message": null,
       "checked_url": "https://mirrors.ustc.edu.cn/brew.git/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:38.999849Z"
+      "timestamp": "2026-12-31T04:58:28.083856Z"
     },
     {
-      "id": "huggingface-hf-mirror",
-      "name": "hf-mirror Hugging Face Mirror",
-      "category": "huggingface",
-      "url": "https://hf-mirror.com",
+      "id": "go-proxy-cn",
+      "name": "China Go Module Proxy",
+      "category": "go",
+      "url": "https://goproxy.cn",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 285.77,
+      "response_time_ms": 702.01,
       "error_message": null,
-      "checked_url": "https://hf-mirror.com/api/models/gpt2",
-      "verify_type": "http",
+      "checked_url": "https://goproxy.cn/github.com/pkg/errors/@v/v0.9.1.info",
+      "verify_type": "go_proxy",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.398231Z"
+      "timestamp": "2026-12-31T04:58:28.862487Z"
     },
     {
-      "id": "github-release-tuna",
-      "name": "Tsinghua TUNA GitHub Release Mirror",
-      "category": "github-release",
-      "url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/",
+      "id": "go-proxy-aliyun",
+      "name": "Alibaba Cloud Go Module Proxy",
+      "category": "go",
+      "url": "https://mirrors.aliyun.com/goproxy/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 881.83,
+      "response_time_ms": 503.65,
       "error_message": null,
-      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/git-for-windows/git/",
-      "verify_type": "http",
+      "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
+      "verify_type": "go_proxy",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.898181Z"
-    },
-    {
-      "id": "github-release-ustc",
-      "name": "USTC GitHub Release Mirror",
-      "category": "github-release",
-      "url": "https://mirrors.ustc.edu.cn/github-release/",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 858.91,
-      "error_message": null,
-      "checked_url": "https://mirrors.ustc.edu.cn/help/github-release.html",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.934516Z"
+      "timestamp": "2026-12-31T04:58:29.184162Z"
     },
     {
       "id": "ubuntu-ustc",
@@ -411,26 +340,40 @@
       "url": "https://mirrors.ustc.edu.cn/ubuntu/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 3498.97,
+      "response_time_ms": 4101.22,
       "error_message": null,
       "checked_url": "https://mirrors.ustc.edu.cn/ubuntu/dists/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.402515Z"
+      "timestamp": "2026-12-31T04:58:25.865580Z"
     },
     {
-      "id": "pip-ustc",
-      "name": "USTC PyPI Mirror",
-      "category": "pip",
-      "url": "https://pypi.mirrors.ustc.edu.cn/simple",
+      "id": "github-release-tuna",
+      "name": "Tsinghua TUNA GitHub Release Mirror",
+      "category": "github-release",
+      "url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 4116.83,
+      "response_time_ms": 826.65,
       "error_message": null,
-      "checked_url": "https://pypi.mirrors.ustc.edu.cn/simple/pip/",
+      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/git-for-windows/git/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:37.395669Z"
+      "timestamp": "2026-12-31T04:58:29.466105Z"
+    },
+    {
+      "id": "github-release-ustc",
+      "name": "USTC GitHub Release Mirror",
+      "category": "github-release",
+      "url": "https://mirrors.ustc.edu.cn/github-release/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 911.01,
+      "error_message": null,
+      "checked_url": "https://mirrors.ustc.edu.cn/help/github-release.html",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:29.565198Z"
     },
     {
       "id": "cargo-ustc",
@@ -439,12 +382,40 @@
       "url": "https://mirrors.ustc.edu.cn/crates.io-index/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 3020.26,
+      "response_time_ms": 3127.93,
       "error_message": null,
       "checked_url": "https://mirrors.ustc.edu.cn/crates.io-index/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:38.512192Z"
+      "timestamp": "2026-12-31T04:58:27.477086Z"
+    },
+    {
+      "id": "huggingface-hf-mirror",
+      "name": "hf-mirror Hugging Face Mirror",
+      "category": "huggingface",
+      "url": "https://hf-mirror.com",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 538.25,
+      "error_message": null,
+      "checked_url": "https://hf-mirror.com/api/models/gpt2",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:30.293529Z"
+    },
+    {
+      "id": "docker-ce-ustc",
+      "name": "USTC Docker CE Mirror",
+      "category": "docker-ce",
+      "url": "https://mirrors.ustc.edu.cn/docker-ce/linux/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 5100.28,
+      "error_message": null,
+      "checked_url": "https://mirrors.ustc.edu.cn/docker-ce/linux/ubuntu/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:25.867258Z"
     },
     {
       "id": "alpine-tuna",
@@ -453,40 +424,26 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 886.51,
+      "response_time_ms": 816.68,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/MIRRORS.txt",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.685225Z"
+      "timestamp": "2026-12-31T04:58:30.476972Z"
     },
     {
-      "id": "alpine-ustc",
-      "name": "USTC Alpine Mirror",
-      "category": "alpine",
-      "url": "https://mirrors.ustc.edu.cn/alpine/",
+      "id": "pip-ustc",
+      "name": "USTC PyPI Mirror",
+      "category": "pip",
+      "url": "https://pypi.mirrors.ustc.edu.cn/simple",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 872.69,
+      "response_time_ms": 5490.1,
       "error_message": null,
-      "checked_url": "https://mirrors.ustc.edu.cn/alpine/MIRRORS.txt",
+      "checked_url": "https://pypi.mirrors.ustc.edu.cn/simple/pip/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.780742Z"
-    },
-    {
-      "id": "python-install-tuna",
-      "name": "Tsinghua TUNA Python Releases Mirror",
-      "category": "python-install",
-      "url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 930.13,
-      "error_message": null,
-      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.902235Z"
+      "timestamp": "2026-12-31T04:58:25.860998Z"
     },
     {
       "id": "conda-ustc",
@@ -495,26 +452,40 @@
       "url": "https://mirrors.ustc.edu.cn/anaconda/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 2565.73,
+      "response_time_ms": 2837.1,
       "error_message": null,
       "checked_url": "https://mirrors.ustc.edu.cn/anaconda/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.336106Z"
+      "timestamp": "2026-12-31T04:58:28.626921Z"
     },
     {
-      "id": "python-install-huawei",
-      "name": "Huawei Cloud Python Releases Mirror",
-      "category": "python-install",
-      "url": "https://mirrors.huaweicloud.com/python/",
+      "id": "alpine-ustc",
+      "name": "USTC Alpine Mirror",
+      "category": "alpine",
+      "url": "https://mirrors.ustc.edu.cn/alpine/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1265.62,
+      "response_time_ms": 957.27,
       "error_message": null,
-      "checked_url": "https://mirrors.huaweicloud.com/python/",
+      "checked_url": "https://mirrors.ustc.edu.cn/alpine/MIRRORS.txt",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.794163Z"
+      "timestamp": "2026-12-31T04:58:30.605784Z"
+    },
+    {
+      "id": "python-install-tuna",
+      "name": "Tsinghua TUNA Python Releases Mirror",
+      "category": "python-install",
+      "url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 857.26,
+      "error_message": null,
+      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:30.968269Z"
     },
     {
       "id": "github-release-ghfast",
@@ -528,7 +499,21 @@
       "checked_url": "https://ghfast.top/https://github.com/cli/cli/releases/download/v2.69.0/gh_2.69.0_checksums.txt",
       "verify_type": "github_proxy",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.972723Z"
+      "timestamp": "2026-12-31T04:58:29.688604Z"
+    },
+    {
+      "id": "python-install-huawei",
+      "name": "Huawei Cloud Python Releases Mirror",
+      "category": "python-install",
+      "url": "https://mirrors.huaweicloud.com/python/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 1329.57,
+      "error_message": null,
+      "checked_url": "https://mirrors.huaweicloud.com/python/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:30.833115Z"
     },
     {
       "id": "github-repo-ghfast",
@@ -542,21 +527,7 @@
       "checked_url": "https://ghfast.top/https://github.com/cli/cli/archive/refs/heads/trunk.zip",
       "verify_type": "github_proxy",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:40.029534Z"
-    },
-    {
-      "id": "rust-install-tuna",
-      "name": "Tsinghua TUNA Rustup Mirror",
-      "category": "rust-install",
-      "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 826.55,
-      "error_message": null,
-      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.833122Z"
+      "timestamp": "2026-12-31T04:58:29.967588Z"
     },
     {
       "id": "node-install-tuna",
@@ -565,26 +536,12 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1129.02,
+      "response_time_ms": 1087.56,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.533195Z"
-    },
-    {
-      "id": "rust-install-ustc",
-      "name": "USTC Rust Static Mirror",
-      "category": "rust-install",
-      "url": "https://mirrors.ustc.edu.cn/rust-static",
-      "status": "ok",
-      "http_status": 200,
-      "response_time_ms": 856.6,
-      "error_message": null,
-      "checked_url": "https://mirrors.ustc.edu.cn/rust-static/rustup/release-stable.toml",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.902609Z"
+      "timestamp": "2026-12-31T04:58:31.352525Z"
     },
     {
       "id": "conda-install-tuna",
@@ -593,12 +550,26 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1231.59,
+      "response_time_ms": 1137.46,
       "error_message": null,
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.572488Z"
+      "timestamp": "2026-12-31T04:58:31.464840Z"
+    },
+    {
+      "id": "rust-install-tuna",
+      "name": "Tsinghua TUNA Rustup Mirror",
+      "category": "rust-install",
+      "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 800.75,
+      "error_message": null,
+      "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:31.826298Z"
     },
     {
       "id": "node-install-npmmirror",
@@ -607,12 +578,12 @@
       "url": "https://npmmirror.com/mirrors/node/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1376.46,
+      "response_time_ms": 1512.17,
       "error_message": null,
       "checked_url": "https://npmmirror.com/mirrors/node/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.513907Z"
+      "timestamp": "2026-12-31T04:58:31.294377Z"
     },
     {
       "id": "conda-install-ustc",
@@ -621,12 +592,12 @@
       "url": "https://mirrors.ustc.edu.cn/anaconda/miniconda/",
       "status": "ok",
       "http_status": 200,
-      "response_time_ms": 1265.12,
+      "response_time_ms": 1349.58,
       "error_message": null,
       "checked_url": "https://mirrors.ustc.edu.cn/anaconda/miniconda/",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:41.654188Z"
+      "timestamp": "2026-12-31T04:58:31.563826Z"
     },
     {
       "id": "go-install-tuna",
@@ -635,12 +606,54 @@
       "url": "https://mirrors.tuna.tsinghua.edu.cn/golang/",
       "status": "http_404",
       "http_status": 404,
-      "response_time_ms": 1197.14,
+      "response_time_ms": 826.46,
       "error_message": "Expected 200, got 404",
       "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/golang/",
       "verify_type": "http",
       "is_inconclusive": true,
-      "timestamp": "2026-12-30T04:54:42.060590Z"
+      "timestamp": "2026-12-31T04:58:32.163461Z"
+    },
+    {
+      "id": "rust-install-ustc",
+      "name": "USTC Rust Static Mirror",
+      "category": "rust-install",
+      "url": "https://mirrors.ustc.edu.cn/rust-static",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 908.77,
+      "error_message": null,
+      "checked_url": "https://mirrors.ustc.edu.cn/rust-static/rustup/release-stable.toml",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:32.151109Z"
+    },
+    {
+      "id": "go-install-aliyun",
+      "name": "Alibaba Cloud Go Binary Mirror",
+      "category": "go-install",
+      "url": "https://mirrors.aliyun.com/golang/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 1814.98,
+      "error_message": null,
+      "checked_url": "https://mirrors.aliyun.com/golang/",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:32.408946Z"
+    },
+    {
+      "id": "npm-tencent",
+      "name": "Tencent Cloud NPM Mirror",
+      "category": "npm",
+      "url": "https://mirrors.cloud.tencent.com/npm/",
+      "status": "ok",
+      "http_status": 200,
+      "response_time_ms": 13341.58,
+      "error_message": null,
+      "checked_url": "https://mirrors.cloud.tencent.com/npm/npm",
+      "verify_type": "http",
+      "is_inconclusive": false,
+      "timestamp": "2026-12-31T04:58:25.861718Z"
     },
     {
       "id": "flutter-cfug",
@@ -649,26 +662,12 @@
       "url": "https://storage.flutter-io.cn",
       "status": "http_5xx",
       "http_status": 522,
-      "response_time_ms": 19585.18,
+      "response_time_ms": 19756.98,
       "error_message": "Server error: 522",
       "checked_url": "https://storage.flutter-io.cn/flutter_infra_release/releases/releases_linux.json",
       "verify_type": "http",
       "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:39.882891Z"
-    },
-    {
-      "id": "go-install-aliyun",
-      "name": "Alibaba Cloud Go Binary Mirror",
-      "category": "go-install",
-      "url": "https://mirrors.aliyun.com/golang/",
-      "status": "http_404",
-      "http_status": 404,
-      "response_time_ms": 30156.48,
-      "error_message": "Expected 200, got 404",
-      "checked_url": "https://mirrors.aliyun.com/golang/",
-      "verify_type": "http",
-      "is_inconclusive": false,
-      "timestamp": "2026-12-30T04:54:42.446471Z"
+      "timestamp": "2026-12-31T04:58:29.438936Z"
     }
   ],
   "category_rankings": {
@@ -680,12 +679,12 @@
         "url": "https://mirrors.aliyun.com/pypi/simple",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 231.43,
+        "response_time_ms": 619.98,
         "error_message": null,
         "checked_url": "https://mirrors.aliyun.com/pypi/simple/pip/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:37.395901Z",
+        "timestamp": "2026-12-31T04:58:25.861191Z",
         "rank": 1,
         "priority": 3
       },
@@ -698,12 +697,12 @@
           "url": "https://mirrors.aliyun.com/pypi/simple",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 231.43,
+          "response_time_ms": 619.98,
           "error_message": null,
           "checked_url": "https://mirrors.aliyun.com/pypi/simple/pip/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.395901Z",
+          "timestamp": "2026-12-31T04:58:25.861191Z",
           "rank": 1,
           "priority": 3
         },
@@ -714,12 +713,12 @@
           "url": "https://pypi.tuna.tsinghua.edu.cn/simple",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1702.53,
+          "response_time_ms": 2222.45,
           "error_message": null,
           "checked_url": "https://pypi.tuna.tsinghua.edu.cn/simple/pip/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.395200Z",
+          "timestamp": "2026-12-31T04:58:25.860638Z",
           "rank": 2,
           "priority": 1
         },
@@ -730,12 +729,12 @@
           "url": "https://pypi.mirrors.ustc.edu.cn/simple",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 4116.83,
+          "response_time_ms": 5490.1,
           "error_message": null,
           "checked_url": "https://pypi.mirrors.ustc.edu.cn/simple/pip/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.395669Z",
+          "timestamp": "2026-12-31T04:58:25.860998Z",
           "rank": 3,
           "priority": 2
         }
@@ -751,12 +750,12 @@
         "url": "https://docker.m.daocloud.io",
         "status": "ok",
         "http_status": 401,
-        "response_time_ms": 646.78,
+        "response_time_ms": 922.63,
         "error_message": null,
         "checked_url": "https://docker.m.daocloud.io/v2/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:37.627971Z",
+        "timestamp": "2026-12-31T04:58:26.481998Z",
         "rank": 1,
         "priority": 2
       },
@@ -769,12 +768,12 @@
           "url": "https://docker.m.daocloud.io",
           "status": "ok",
           "http_status": 401,
-          "response_time_ms": 646.78,
+          "response_time_ms": 922.63,
           "error_message": null,
           "checked_url": "https://docker.m.daocloud.io/v2/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.627971Z",
+          "timestamp": "2026-12-31T04:58:26.481998Z",
           "rank": 1,
           "priority": 2
         },
@@ -785,12 +784,12 @@
           "url": "https://docker.hlmirror.com",
           "status": "ok",
           "http_status": 401,
-          "response_time_ms": 1171.02,
+          "response_time_ms": 1220.16,
           "error_message": null,
           "checked_url": "https://docker.hlmirror.com/v2/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:38.275582Z",
+          "timestamp": "2026-12-31T04:58:27.405396Z",
           "rank": 2,
           "priority": 9
         },
@@ -801,69 +800,14 @@
           "url": "https://docker.1ms.run",
           "status": "ok",
           "http_status": 401,
-          "response_time_ms": 1582.35,
+          "response_time_ms": 1606.43,
           "error_message": null,
           "checked_url": "https://docker.1ms.run/v2/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.405809Z",
+          "timestamp": "2026-12-31T04:58:25.869912Z",
           "rank": 3,
           "priority": 1
-        }
-      ],
-      "all_failed": false,
-      "critical": false
-    },
-    "npm": {
-      "recommended_mirror": {
-        "id": "npm-npmmirror",
-        "name": "npmmirror (Taobao)",
-        "category": "npm",
-        "url": "https://registry.npmmirror.com",
-        "status": "ok",
-        "http_status": 200,
-        "response_time_ms": 1113.19,
-        "error_message": null,
-        "checked_url": "https://registry.npmmirror.com/npm",
-        "verify_type": "http",
-        "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:37.396326Z",
-        "rank": 1,
-        "priority": 1
-      },
-      "recommended_mirror_id": "npm-npmmirror",
-      "ranked_results": [
-        {
-          "id": "npm-npmmirror",
-          "name": "npmmirror (Taobao)",
-          "category": "npm",
-          "url": "https://registry.npmmirror.com",
-          "status": "ok",
-          "http_status": 200,
-          "response_time_ms": 1113.19,
-          "error_message": null,
-          "checked_url": "https://registry.npmmirror.com/npm",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.396326Z",
-          "rank": 1,
-          "priority": 1
-        },
-        {
-          "id": "npm-tencent",
-          "name": "Tencent Cloud NPM Mirror",
-          "category": "npm",
-          "url": "https://mirrors.cloud.tencent.com/npm/",
-          "status": "ok",
-          "http_status": 200,
-          "response_time_ms": 1936.98,
-          "error_message": null,
-          "checked_url": "https://mirrors.cloud.tencent.com/npm/npm",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.398144Z",
-          "rank": 2,
-          "priority": 2
         }
       ],
       "all_failed": false,
@@ -877,12 +821,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 1307.58,
+        "response_time_ms": 1930.56,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:37.403884Z",
+        "timestamp": "2026-12-31T04:58:25.866440Z",
         "rank": 1,
         "priority": 1
       },
@@ -895,12 +839,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1307.58,
+          "response_time_ms": 1930.56,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.403884Z",
+          "timestamp": "2026-12-31T04:58:25.866440Z",
           "rank": 1,
           "priority": 1
         },
@@ -911,12 +855,12 @@
           "url": "https://mirrors.ustc.edu.cn/docker-ce/linux/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 2492.57,
+          "response_time_ms": 5100.28,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/docker-ce/linux/ubuntu/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.404899Z",
+          "timestamp": "2026-12-31T04:58:25.867258Z",
           "rank": 2,
           "priority": 2
         }
@@ -932,12 +876,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 1598.68,
+        "response_time_ms": 1945.52,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/dists/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:37.400484Z",
+        "timestamp": "2026-12-31T04:58:25.863081Z",
         "rank": 1,
         "priority": 1
       },
@@ -950,12 +894,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1598.68,
+          "response_time_ms": 1945.52,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/dists/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.400484Z",
+          "timestamp": "2026-12-31T04:58:25.863081Z",
           "rank": 1,
           "priority": 1
         },
@@ -966,12 +910,12 @@
           "url": "https://mirrors.ustc.edu.cn/ubuntu/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 3498.97,
+          "response_time_ms": 4101.22,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/ubuntu/dists/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:37.402515Z",
+          "timestamp": "2026-12-31T04:58:25.865580Z",
           "rank": 2,
           "priority": 2
         }
@@ -987,12 +931,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 872.15,
+        "response_time_ms": 803.48,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/brew.git/HEAD",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:38.988924Z",
+        "timestamp": "2026-12-31T04:58:27.809297Z",
         "rank": 1,
         "priority": 1
       },
@@ -1005,12 +949,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 872.15,
+          "response_time_ms": 803.48,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/brew.git/HEAD",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:38.988924Z",
+          "timestamp": "2026-12-31T04:58:27.809297Z",
           "rank": 1,
           "priority": 1
         },
@@ -1021,12 +965,12 @@
           "url": "https://mirrors.ustc.edu.cn/brew.git",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1397.59,
+          "response_time_ms": 1381.52,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/brew.git/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:38.999849Z",
+          "timestamp": "2026-12-31T04:58:28.083856Z",
           "rank": 2,
           "priority": 2
         }
@@ -1042,12 +986,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 1169.95,
+        "response_time_ms": 1063.75,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:38.712223Z",
+        "timestamp": "2026-12-31T04:58:27.797759Z",
         "rank": 1,
         "priority": 2
       },
@@ -1060,12 +1004,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1169.95,
+          "response_time_ms": 1063.75,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:38.712223Z",
+          "timestamp": "2026-12-31T04:58:27.797759Z",
           "rank": 1,
           "priority": 2
         },
@@ -1076,12 +1020,12 @@
           "url": "https://mirrors.ustc.edu.cn/crates.io-index/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 3020.26,
+          "response_time_ms": 3127.93,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/crates.io-index/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:38.512192Z",
+          "timestamp": "2026-12-31T04:58:27.477086Z",
           "rank": 2,
           "priority": 1
         }
@@ -1089,56 +1033,56 @@
       "all_failed": false,
       "critical": false
     },
-    "go": {
+    "npm": {
       "recommended_mirror": {
-        "id": "go-proxy-aliyun",
-        "name": "Alibaba Cloud Go Module Proxy",
-        "category": "go",
-        "url": "https://mirrors.aliyun.com/goproxy/",
+        "id": "npm-npmmirror",
+        "name": "npmmirror (Taobao)",
+        "category": "npm",
+        "url": "https://registry.npmmirror.com",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 167.1,
+        "response_time_ms": 3320.57,
         "error_message": null,
-        "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
-        "verify_type": "go_proxy",
+        "checked_url": "https://registry.npmmirror.com/npm",
+        "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:39.861826Z",
+        "timestamp": "2026-12-31T04:58:25.861514Z",
         "rank": 1,
-        "priority": 2
+        "priority": 1
       },
-      "recommended_mirror_id": "go-proxy-aliyun",
+      "recommended_mirror_id": "npm-npmmirror",
       "ranked_results": [
         {
-          "id": "go-proxy-aliyun",
-          "name": "Alibaba Cloud Go Module Proxy",
-          "category": "go",
-          "url": "https://mirrors.aliyun.com/goproxy/",
+          "id": "npm-npmmirror",
+          "name": "npmmirror (Taobao)",
+          "category": "npm",
+          "url": "https://registry.npmmirror.com",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 167.1,
+          "response_time_ms": 3320.57,
           "error_message": null,
-          "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
-          "verify_type": "go_proxy",
+          "checked_url": "https://registry.npmmirror.com/npm",
+          "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.861826Z",
+          "timestamp": "2026-12-31T04:58:25.861514Z",
           "rank": 1,
-          "priority": 2
+          "priority": 1
         },
         {
-          "id": "go-proxy-cn",
-          "name": "China Go Module Proxy",
-          "category": "go",
-          "url": "https://goproxy.cn",
+          "id": "npm-tencent",
+          "name": "Tencent Cloud NPM Mirror",
+          "category": "npm",
+          "url": "https://mirrors.cloud.tencent.com/npm/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 485.94,
+          "response_time_ms": 13341.58,
           "error_message": null,
-          "checked_url": "https://goproxy.cn/github.com/pkg/errors/@v/v0.9.1.info",
-          "verify_type": "go_proxy",
+          "checked_url": "https://mirrors.cloud.tencent.com/npm/npm",
+          "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.447995Z",
+          "timestamp": "2026-12-31T04:58:25.861718Z",
           "rank": 2,
-          "priority": 1
+          "priority": 2
         }
       ],
       "all_failed": false,
@@ -1152,12 +1096,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 873.23,
+        "response_time_ms": 824.64,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:39.098532Z",
+        "timestamp": "2026-12-31T04:58:28.613529Z",
         "rank": 1,
         "priority": 1
       },
@@ -1170,12 +1114,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 873.23,
+          "response_time_ms": 824.64,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.098532Z",
+          "timestamp": "2026-12-31T04:58:28.613529Z",
           "rank": 1,
           "priority": 1
         },
@@ -1186,12 +1130,12 @@
           "url": "https://mirrors.ustc.edu.cn/anaconda/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 2565.73,
+          "response_time_ms": 2837.1,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/anaconda/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.336106Z",
+          "timestamp": "2026-12-31T04:58:28.626921Z",
           "rank": 2,
           "priority": 2
         }
@@ -1199,39 +1143,55 @@
       "all_failed": false,
       "critical": false
     },
-    "huggingface": {
+    "go": {
       "recommended_mirror": {
-        "id": "huggingface-hf-mirror",
-        "name": "hf-mirror Hugging Face Mirror",
-        "category": "huggingface",
-        "url": "https://hf-mirror.com",
+        "id": "go-proxy-aliyun",
+        "name": "Alibaba Cloud Go Module Proxy",
+        "category": "go",
+        "url": "https://mirrors.aliyun.com/goproxy/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 285.77,
+        "response_time_ms": 503.65,
         "error_message": null,
-        "checked_url": "https://hf-mirror.com/api/models/gpt2",
-        "verify_type": "http",
+        "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
+        "verify_type": "go_proxy",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:40.398231Z",
+        "timestamp": "2026-12-31T04:58:29.184162Z",
         "rank": 1,
-        "priority": 1
+        "priority": 2
       },
-      "recommended_mirror_id": "huggingface-hf-mirror",
+      "recommended_mirror_id": "go-proxy-aliyun",
       "ranked_results": [
         {
-          "id": "huggingface-hf-mirror",
-          "name": "hf-mirror Hugging Face Mirror",
-          "category": "huggingface",
-          "url": "https://hf-mirror.com",
+          "id": "go-proxy-aliyun",
+          "name": "Alibaba Cloud Go Module Proxy",
+          "category": "go",
+          "url": "https://mirrors.aliyun.com/goproxy/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 285.77,
+          "response_time_ms": 503.65,
           "error_message": null,
-          "checked_url": "https://hf-mirror.com/api/models/gpt2",
-          "verify_type": "http",
+          "checked_url": "https://mirrors.aliyun.com/goproxy/github.com/pkg/errors/@v/v0.9.1.info",
+          "verify_type": "go_proxy",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.398231Z",
+          "timestamp": "2026-12-31T04:58:29.184162Z",
           "rank": 1,
+          "priority": 2
+        },
+        {
+          "id": "go-proxy-cn",
+          "name": "China Go Module Proxy",
+          "category": "go",
+          "url": "https://goproxy.cn",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 702.01,
+          "error_message": null,
+          "checked_url": "https://goproxy.cn/github.com/pkg/errors/@v/v0.9.1.info",
+          "verify_type": "go_proxy",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:28.862487Z",
+          "rank": 2,
           "priority": 1
         }
       ],
@@ -1240,39 +1200,23 @@
     },
     "github-release": {
       "recommended_mirror": {
-        "id": "github-release-ustc",
-        "name": "USTC GitHub Release Mirror",
+        "id": "github-release-tuna",
+        "name": "Tsinghua TUNA GitHub Release Mirror",
         "category": "github-release",
-        "url": "https://mirrors.ustc.edu.cn/github-release/",
+        "url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 858.91,
+        "response_time_ms": 826.65,
         "error_message": null,
-        "checked_url": "https://mirrors.ustc.edu.cn/help/github-release.html",
+        "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/git-for-windows/git/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:39.934516Z",
+        "timestamp": "2026-12-31T04:58:29.466105Z",
         "rank": 1,
-        "priority": 2
+        "priority": 1
       },
-      "recommended_mirror_id": "github-release-ustc",
+      "recommended_mirror_id": "github-release-tuna",
       "ranked_results": [
-        {
-          "id": "github-release-ustc",
-          "name": "USTC GitHub Release Mirror",
-          "category": "github-release",
-          "url": "https://mirrors.ustc.edu.cn/github-release/",
-          "status": "ok",
-          "http_status": 200,
-          "response_time_ms": 858.91,
-          "error_message": null,
-          "checked_url": "https://mirrors.ustc.edu.cn/help/github-release.html",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.934516Z",
-          "rank": 1,
-          "priority": 2
-        },
         {
           "id": "github-release-tuna",
           "name": "Tsinghua TUNA GitHub Release Mirror",
@@ -1280,14 +1224,30 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 881.83,
+          "response_time_ms": 826.65,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/github-release/git-for-windows/git/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.898181Z",
-          "rank": 2,
+          "timestamp": "2026-12-31T04:58:29.466105Z",
+          "rank": 1,
           "priority": 1
+        },
+        {
+          "id": "github-release-ustc",
+          "name": "USTC GitHub Release Mirror",
+          "category": "github-release",
+          "url": "https://mirrors.ustc.edu.cn/github-release/",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 911.01,
+          "error_message": null,
+          "checked_url": "https://mirrors.ustc.edu.cn/help/github-release.html",
+          "verify_type": "http",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:29.565198Z",
+          "rank": 2,
+          "priority": 2
         },
         {
           "id": "github-release-ghfast",
@@ -1301,7 +1261,7 @@
           "checked_url": "https://ghfast.top/https://github.com/cli/cli/releases/download/v2.69.0/gh_2.69.0_checksums.txt",
           "verify_type": "github_proxy",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.972723Z",
+          "timestamp": "2026-12-31T04:58:29.688604Z",
           "rank": 3,
           "priority": 3
         }
@@ -1309,41 +1269,64 @@
       "all_failed": false,
       "critical": false
     },
-    "alpine": {
+    "huggingface": {
       "recommended_mirror": {
-        "id": "alpine-ustc",
-        "name": "USTC Alpine Mirror",
-        "category": "alpine",
-        "url": "https://mirrors.ustc.edu.cn/alpine/",
+        "id": "huggingface-hf-mirror",
+        "name": "hf-mirror Hugging Face Mirror",
+        "category": "huggingface",
+        "url": "https://hf-mirror.com",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 872.69,
+        "response_time_ms": 538.25,
         "error_message": null,
-        "checked_url": "https://mirrors.ustc.edu.cn/alpine/MIRRORS.txt",
+        "checked_url": "https://hf-mirror.com/api/models/gpt2",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:40.780742Z",
+        "timestamp": "2026-12-31T04:58:30.293529Z",
         "rank": 1,
-        "priority": 2
+        "priority": 1
       },
-      "recommended_mirror_id": "alpine-ustc",
+      "recommended_mirror_id": "huggingface-hf-mirror",
       "ranked_results": [
         {
-          "id": "alpine-ustc",
-          "name": "USTC Alpine Mirror",
-          "category": "alpine",
-          "url": "https://mirrors.ustc.edu.cn/alpine/",
+          "id": "huggingface-hf-mirror",
+          "name": "hf-mirror Hugging Face Mirror",
+          "category": "huggingface",
+          "url": "https://hf-mirror.com",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 872.69,
+          "response_time_ms": 538.25,
           "error_message": null,
-          "checked_url": "https://mirrors.ustc.edu.cn/alpine/MIRRORS.txt",
+          "checked_url": "https://hf-mirror.com/api/models/gpt2",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.780742Z",
+          "timestamp": "2026-12-31T04:58:30.293529Z",
           "rank": 1,
-          "priority": 2
-        },
+          "priority": 1
+        }
+      ],
+      "all_failed": false,
+      "critical": false
+    },
+    "alpine": {
+      "recommended_mirror": {
+        "id": "alpine-tuna",
+        "name": "Tsinghua TUNA Alpine Mirror",
+        "category": "alpine",
+        "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/",
+        "status": "ok",
+        "http_status": 200,
+        "response_time_ms": 816.68,
+        "error_message": null,
+        "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/MIRRORS.txt",
+        "verify_type": "http",
+        "is_inconclusive": false,
+        "timestamp": "2026-12-31T04:58:30.476972Z",
+        "rank": 1,
+        "priority": 1
+      },
+      "recommended_mirror_id": "alpine-tuna",
+      "ranked_results": [
         {
           "id": "alpine-tuna",
           "name": "Tsinghua TUNA Alpine Mirror",
@@ -1351,14 +1334,30 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 886.51,
+          "response_time_ms": 816.68,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/MIRRORS.txt",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.685225Z",
-          "rank": 2,
+          "timestamp": "2026-12-31T04:58:30.476972Z",
+          "rank": 1,
           "priority": 1
+        },
+        {
+          "id": "alpine-ustc",
+          "name": "USTC Alpine Mirror",
+          "category": "alpine",
+          "url": "https://mirrors.ustc.edu.cn/alpine/",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 957.27,
+          "error_message": null,
+          "checked_url": "https://mirrors.ustc.edu.cn/alpine/MIRRORS.txt",
+          "verify_type": "http",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:30.605784Z",
+          "rank": 2,
+          "priority": 2
         }
       ],
       "all_failed": false,
@@ -1372,12 +1371,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 930.13,
+        "response_time_ms": 857.26,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:40.902235Z",
+        "timestamp": "2026-12-31T04:58:30.968269Z",
         "rank": 1,
         "priority": 2
       },
@@ -1390,12 +1389,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 930.13,
+          "response_time_ms": 857.26,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/python/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.902235Z",
+          "timestamp": "2026-12-31T04:58:30.968269Z",
           "rank": 1,
           "priority": 2
         },
@@ -1406,12 +1405,12 @@
           "url": "https://mirrors.huaweicloud.com/python/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1265.62,
+          "response_time_ms": 1329.57,
           "error_message": null,
           "checked_url": "https://mirrors.huaweicloud.com/python/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.794163Z",
+          "timestamp": "2026-12-31T04:58:30.833115Z",
           "rank": 2,
           "priority": 1
         }
@@ -1435,68 +1434,13 @@
           "checked_url": "https://ghfast.top/https://github.com/cli/cli/archive/refs/heads/trunk.zip",
           "verify_type": "github_proxy",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:40.029534Z",
+          "timestamp": "2026-12-31T04:58:29.967588Z",
           "rank": 1,
           "priority": 1
         }
       ],
       "all_failed": true,
       "critical": true
-    },
-    "rust-install": {
-      "recommended_mirror": {
-        "id": "rust-install-tuna",
-        "name": "Tsinghua TUNA Rustup Mirror",
-        "category": "rust-install",
-        "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
-        "status": "ok",
-        "http_status": 200,
-        "response_time_ms": 826.55,
-        "error_message": null,
-        "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
-        "verify_type": "http",
-        "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:41.833122Z",
-        "rank": 1,
-        "priority": 1
-      },
-      "recommended_mirror_id": "rust-install-tuna",
-      "ranked_results": [
-        {
-          "id": "rust-install-tuna",
-          "name": "Tsinghua TUNA Rustup Mirror",
-          "category": "rust-install",
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
-          "status": "ok",
-          "http_status": 200,
-          "response_time_ms": 826.55,
-          "error_message": null,
-          "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.833122Z",
-          "rank": 1,
-          "priority": 1
-        },
-        {
-          "id": "rust-install-ustc",
-          "name": "USTC Rust Static Mirror",
-          "category": "rust-install",
-          "url": "https://mirrors.ustc.edu.cn/rust-static",
-          "status": "ok",
-          "http_status": 200,
-          "response_time_ms": 856.6,
-          "error_message": null,
-          "checked_url": "https://mirrors.ustc.edu.cn/rust-static/rustup/release-stable.toml",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.902609Z",
-          "rank": 2,
-          "priority": 2
-        }
-      ],
-      "all_failed": false,
-      "critical": false
     },
     "node-install": {
       "recommended_mirror": {
@@ -1506,12 +1450,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 1129.02,
+        "response_time_ms": 1087.56,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:41.533195Z",
+        "timestamp": "2026-12-31T04:58:31.352525Z",
         "rank": 1,
         "priority": 2
       },
@@ -1524,12 +1468,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1129.02,
+          "response_time_ms": 1087.56,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.533195Z",
+          "timestamp": "2026-12-31T04:58:31.352525Z",
           "rank": 1,
           "priority": 2
         },
@@ -1540,12 +1484,12 @@
           "url": "https://npmmirror.com/mirrors/node/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1376.46,
+          "response_time_ms": 1512.17,
           "error_message": null,
           "checked_url": "https://npmmirror.com/mirrors/node/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.513907Z",
+          "timestamp": "2026-12-31T04:58:31.294377Z",
           "rank": 2,
           "priority": 1
         }
@@ -1561,12 +1505,12 @@
         "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
         "status": "ok",
         "http_status": 200,
-        "response_time_ms": 1231.59,
+        "response_time_ms": 1137.46,
         "error_message": null,
         "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
         "verify_type": "http",
         "is_inconclusive": false,
-        "timestamp": "2026-12-30T04:54:41.572488Z",
+        "timestamp": "2026-12-31T04:58:31.464840Z",
         "rank": 1,
         "priority": 1
       },
@@ -1579,12 +1523,12 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1231.59,
+          "response_time_ms": 1137.46,
           "error_message": null,
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/miniconda/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.572488Z",
+          "timestamp": "2026-12-31T04:58:31.464840Z",
           "rank": 1,
           "priority": 1
         },
@@ -1595,12 +1539,67 @@
           "url": "https://mirrors.ustc.edu.cn/anaconda/miniconda/",
           "status": "ok",
           "http_status": 200,
-          "response_time_ms": 1265.12,
+          "response_time_ms": 1349.58,
           "error_message": null,
           "checked_url": "https://mirrors.ustc.edu.cn/anaconda/miniconda/",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:41.654188Z",
+          "timestamp": "2026-12-31T04:58:31.563826Z",
+          "rank": 2,
+          "priority": 2
+        }
+      ],
+      "all_failed": false,
+      "critical": false
+    },
+    "rust-install": {
+      "recommended_mirror": {
+        "id": "rust-install-tuna",
+        "name": "Tsinghua TUNA Rustup Mirror",
+        "category": "rust-install",
+        "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
+        "status": "ok",
+        "http_status": 200,
+        "response_time_ms": 800.75,
+        "error_message": null,
+        "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
+        "verify_type": "http",
+        "is_inconclusive": false,
+        "timestamp": "2026-12-31T04:58:31.826298Z",
+        "rank": 1,
+        "priority": 1
+      },
+      "recommended_mirror_id": "rust-install-tuna",
+      "ranked_results": [
+        {
+          "id": "rust-install-tuna",
+          "name": "Tsinghua TUNA Rustup Mirror",
+          "category": "rust-install",
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 800.75,
+          "error_message": null,
+          "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup/release-stable.toml",
+          "verify_type": "http",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:31.826298Z",
+          "rank": 1,
+          "priority": 1
+        },
+        {
+          "id": "rust-install-ustc",
+          "name": "USTC Rust Static Mirror",
+          "category": "rust-install",
+          "url": "https://mirrors.ustc.edu.cn/rust-static",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 908.77,
+          "error_message": null,
+          "checked_url": "https://mirrors.ustc.edu.cn/rust-static/rustup/release-stable.toml",
+          "verify_type": "http",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:32.151109Z",
           "rank": 2,
           "priority": 2
         }
@@ -1609,9 +1608,40 @@
       "critical": false
     },
     "go-install": {
-      "recommended_mirror": null,
-      "recommended_mirror_id": null,
+      "recommended_mirror": {
+        "id": "go-install-aliyun",
+        "name": "Alibaba Cloud Go Binary Mirror",
+        "category": "go-install",
+        "url": "https://mirrors.aliyun.com/golang/",
+        "status": "ok",
+        "http_status": 200,
+        "response_time_ms": 1814.98,
+        "error_message": null,
+        "checked_url": "https://mirrors.aliyun.com/golang/",
+        "verify_type": "http",
+        "is_inconclusive": false,
+        "timestamp": "2026-12-31T04:58:32.408946Z",
+        "rank": 1,
+        "priority": 1
+      },
+      "recommended_mirror_id": "go-install-aliyun",
       "ranked_results": [
+        {
+          "id": "go-install-aliyun",
+          "name": "Alibaba Cloud Go Binary Mirror",
+          "category": "go-install",
+          "url": "https://mirrors.aliyun.com/golang/",
+          "status": "ok",
+          "http_status": 200,
+          "response_time_ms": 1814.98,
+          "error_message": null,
+          "checked_url": "https://mirrors.aliyun.com/golang/",
+          "verify_type": "http",
+          "is_inconclusive": false,
+          "timestamp": "2026-12-31T04:58:32.408946Z",
+          "rank": 1,
+          "priority": 1
+        },
         {
           "id": "go-install-tuna",
           "name": "Tsinghua TUNA Go Binary Mirror",
@@ -1619,34 +1649,18 @@
           "url": "https://mirrors.tuna.tsinghua.edu.cn/golang/",
           "status": "http_404",
           "http_status": 404,
-          "response_time_ms": 1197.14,
+          "response_time_ms": 826.46,
           "error_message": "Expected 200, got 404",
           "checked_url": "https://mirrors.tuna.tsinghua.edu.cn/golang/",
           "verify_type": "http",
           "is_inconclusive": true,
-          "timestamp": "2026-12-30T04:54:42.060590Z",
-          "rank": 1,
-          "priority": 9
-        },
-        {
-          "id": "go-install-aliyun",
-          "name": "Alibaba Cloud Go Binary Mirror",
-          "category": "go-install",
-          "url": "https://mirrors.aliyun.com/golang/",
-          "status": "http_404",
-          "http_status": 404,
-          "response_time_ms": 30156.48,
-          "error_message": "Expected 200, got 404",
-          "checked_url": "https://mirrors.aliyun.com/golang/",
-          "verify_type": "http",
-          "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:42.446471Z",
+          "timestamp": "2026-12-31T04:58:32.163461Z",
           "rank": 2,
-          "priority": 1
+          "priority": 9
         }
       ],
-      "all_failed": true,
-      "critical": true
+      "all_failed": false,
+      "critical": false
     },
     "flutter": {
       "recommended_mirror": null,
@@ -1659,12 +1673,12 @@
           "url": "https://storage.flutter-io.cn",
           "status": "http_5xx",
           "http_status": 522,
-          "response_time_ms": 19585.18,
+          "response_time_ms": 19756.98,
           "error_message": "Server error: 522",
           "checked_url": "https://storage.flutter-io.cn/flutter_infra_release/releases/releases_linux.json",
           "verify_type": "http",
           "is_inconclusive": false,
-          "timestamp": "2026-12-30T04:54:39.882891Z",
+          "timestamp": "2026-12-31T04:58:29.438936Z",
           "rank": 1,
           "priority": 1
         }
@@ -1678,7 +1692,7 @@
       "category": "github-release",
       "severity": "warning",
       "message": "1 mirror(s) failed for github-release.",
-      "action": "Recommended mirror: USTC GitHub Release Mirror (https://mirrors.ustc.edu.cn/github-release/)"
+      "action": "Recommended mirror: Tsinghua TUNA GitHub Release Mirror (https://mirrors.tuna.tsinghua.edu.cn/github-release/)"
     },
     {
       "category": "github-repo",
@@ -1688,9 +1702,9 @@
     },
     {
       "category": "go-install",
-      "severity": "critical",
-      "message": "No working mirrors found for go-install. All mirrors failed.",
-      "action": "Please check your network connection or report this issue."
+      "severity": "warning",
+      "message": "1 mirror(s) failed for go-install.",
+      "action": "Recommended mirror: Alibaba Cloud Go Binary Mirror (https://mirrors.aliyun.com/golang/)"
     },
     {
       "category": "flutter",
